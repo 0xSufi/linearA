@@ -1,0 +1,436 @@
+Acta Palaeohispanica XI
+Palaeohispanica 13 (2013), pp. 49-63
+I.S.S.N.: 1578-5386.
+
+
+
+
+             PALEOSARDO: UN NUEVO STAMMBAUM
+
+
+
+                                                        Eduardo Blasco Ferrer
+
+
+
+1. OBJETIVOS
+      El objetivo principal de esta breve intervención no es seguramente una
+(perifraseando a J. du Bellay 1549) Défense et illustration de ma théorie sur
+le Paléosarde, sino demostrar que la postura más cómoda para rechazar mi
+teoría se basa simplemente en el recurso a la homofonía, poniendo de mani-
+fiesto la debilidad del lingüista que no sabe o quiere acometer con el método.
+Peligro ya expuesto por eminentes filósofos y pensadores de la ciencia in-
+vestigativa (Imre Lakatos, Paul Feyerabend, Rudolf Carnap), que justamente
+al azar (chance, caso, Zufall) asignan un valor mínimo, cuando el método
+sobre el que se basa una teoría no es falsificable sino sólamente a través de
+un método más moderno:1 “The objective reason to reject a programm is
+supplied by another programm which explains the previous success of its
+rival and supersedes it by a further display of heuristic power.”
+      Así pues, mi posición, como dije en el artículo publicado en IF, Me-
+thode gegen Zufall,2 desea mostrar que por parte mía no hay apego alguno a
+mi tesis, pero declaro al mismo tiempo las condiciones bajo las cuales estoy
+dispuesto a aceptar una tesis alternativa, e invito por eso a los lingüistas se-
+rios y honrados a examinar detenidamente mi método antes de optar por la
+vía más fácil del azar.3 En mi intervención, para ahorrar largas argumen-
+taciones, me serviré de ejemplos paradigmáticos que representarán cada una
+de las fases de la exposición.
+
+2. MÉTODO CONTRA AZAR
+     En la reconstrucción lingüística de una lengua viva o de un substrato el
+único método sólidamente fiable es el de la segmentación morfológica, va-
+liéndose de criterios escrupolosos de análisis estructural.4 Siguiendo este
+método podremos deducir unidades mínimas funcionales del sistema, y ello
+————
+   1
+       Motterlini 1999, 12.
+   2
+       Blasco Ferrer 2011.
+   3
+       Lakatos 1970, 1.
+   4
+       Haspelmath 2002 para una visión general.
+
+                                                                             49
+                                      Eduardo Blasco Ferrer
+nos permitirá establecer o descartar probables comparaciones con formas a
+primera vista homófonas de otras lenguas. Un solo ejemplo:
+
+         japonés           =          vasco          =          paleosardo
+         toki                         toki                      toki
+         ‘cuando’                     ‘lugar’                   ‘ ’
+
+      Vista sin más, esta comparación conlleva directamente la sospecha de
+mera homofonía, o sea la valorización del papel del azar. Sin embargo, una
+reconstrucción morfológica de las unidades de izquierda y central, y una
+atenta recopilación de topónimos relativos a la unidad de la derecha, con
+indispensable inspección de los lugares referidos, nos permite rellenar de
+manera muy diferente las casillas, antes vacías, relativas a la estructuración y
+formación de cada unidad:
+
+         japonés          vasco                      =             paleosardo
+         to + ki           *don-i/don-gi, lok(atz)                 doni, dogi, toni, lok(i)
+                           lo(g)i, toki, -doi, -d(u)i              toki, -doi, -di
+         ‘cuando’          ‘lugar; lieu planté;                    ‘lugar; barrizal;
+                           barrizal, encenagamiento’               altura esquistosa’5
+
+      No hay lugar a dudas de que el azar no puede explicar de ninguna ma-
+nera la equivalencia perfecta entre los morfemas reconstruídos o documenta-
+dos del (proto)euskara y los morfemas documentados en numerosísimas
+unidades toponímicas libres, derivadas y compuestas del paleosardo. Vamos
+a analizar en el punto siguiente las condiciones a que se refiere Lakatos que
+permiten la comparación entre el protovascuence y el paleosardo.
+
+3. PRODUCTIVIDAD Y PREDICTIVIDAD
+      Como bien saben, el método deductivo de matriz positivista se basa en
+la regularidad de las reglas fonológicas (Lautgesetze), o sea en la productivi-
+dad que se desprende de ellas en el momento de reconstruir una lengua, a
+veces mal documentada (Rest-, Trümmersprachen). Pues bien, sea en vasco
+sea en paleosardo la frecuencia (f) de un morfema (x), es decir fx, que obe-
+dece a reglas evolutivas firmes, es una patente garantía de productividad, y
+asegura por consiguiente la fiabilidad del método deductivo.
+      Pero hay más. El método deductivo se convierte en nomológico,
+cuando además de la productividad obtenemos la condición de predictividad,
+es decir que basándonos solamente en fx podemos conjeturar que habrá
+[fx+1]. Y si el resultado es comprobable, no quedará más remedio que acep-
+tar su potencia heurística.
+
+————
+     5
+         Se trata de alturas de tierra que se desmorona a causa del agua que penetra en sus estratos.
+
+50                                                                    ActPal XI = PalHisp 13
+                            Paleosardo: un nuevo Stammbaum
+      Para el paleosardo, come les haré ver con un solo ejemplo, esta condi-
+ción se ha dado. Antes de exponer el ejemplo es menester hacer hincapié en
+un aspecto del método que no ha quedado suficientemente explotado en la
+reconstrucción del proto-euskera, pero sí en la del paleosardo. Me refiero a
+la necesidad insustituible de valorizar los testimonios toponímicos, sabiendo
+que un  (Peñarroja) encierra casi siempre un nomen appellativum
+(peña roja), y la semántica de éste último aumenta vertiginosamente si existe
+esta condición. Veamos el ejemplo:
+
+       ibérico              topónimo pirenaico            topónimo paleosardo
+                =         quer                          =     kere
+
+      De nuevo la impresión inicial es la de una homofonía. El morfema
+ibérico no necesita muchas explicaciones, porque siguiendo el método es-
+tructural idéntico al seguido para la reconstrucción del proto-euskera y del
+paleosardo lo ha extrapolado Untermann con bases inconfutables, y hoy ha
+quedado aceptado por todos los iberistas.6 Lo que ha ayudado esta vez ha
+sido la toponimia pirenaica, donde se dan muchos quer, desde el Pallars
+hasta el Alt Empordà (Quer, Quer- alt, alb, roig, many etc.).7 En este caso
+tenemos la suerte de que disponemos del lexema catalán antiguo quer, que
+significaba precisamente ‘roca, peña, macizo’ (y así Querroig = Peñarroja).
+Y no sorprendería mucho que los Cer(e)-  hubieran sido los ‘habitantes
+de las peñas de la Cerdanya’. Pues bien, basándome en numerosos morfemas
+paleosardos que tienen la misma estructura (ker-á, [kili]-kere)8 y que se re-
+           
+keré-mule, que lleva en segundo lugar el morfema productivísimo mele <
+*bel- disimilado,9 significara algo así como ‘roca/peña negra/oscura’. La
+sorpresa fue abrumadora, cuando recibí las fotografías del lugar: *kere-mele
+(> Cherémule    ! " #$    
+kere y mele (fx) nos permitía conseguir un resultado predictivo (fx+1), confe-
+riendo al método deductivo plena validez nomológica:
+
+       paleosardo           cat.-pirenaico (+ iber.) Æ        paleosardo
+       kere        +        quer                              keré-mule < *kere+mele
+       fx                   ‘x’                      Æ        fx+1
+       Morfología +         Semántica
+       PRODUCTIVIDAD                                      +   PREDICTIVIDAD = DEDUCCIÓN
+
+
+
+
+————
+   6
+       Untermann 1990, I, 226, § 72.
+   7
+       Blasco Ferrer 2010.
+   8
+       %        #
+   9
+       Blasco Ferrer 2010b.
+
+ActPal XI = PalHisp 13                                                                    51
+                                Eduardo Blasco Ferrer
+4. MORFOLOGÍA PALEOSARDA
+      Las bases de mi reconstrucción del paleosardo corresponden exacta-
+mente a los requisitos del método estructural de segmentación de unidades
+mínimas funcionales en el sistema de origen y que con el apoyo de la
+semántica referencial llevan al carácter deductivo-nomológico del mismo. La
+fiabilidad reconstructiva del método puede apreciarse también en su capaci-
+dad de desvelar alomorfías, o sea variaciones de reglas fonológicas debidas a
+varias condiciones. Así pues, al morfema productivo mas(o) se adjuntan dos
+ejemplos de baso, uno de ellos con el ya visto *bel > mel(e) > nel(e) ‘negro’.
+De esta manera el cuadro variacional nos proporciona una regla de evolución
+interna al paleosardo, y naturalmente bien conocida a su antecedente: /b/ >
+/m/ (*bel-e > mel-e, bas-o > mas-o, *bin-i > -mini, todos en Cerdeña). Si-
+guiendo mecánicamente estos principios está claro que la paragoge de nume-
+rosas raíces reconstruidas (mel-e, ur-i, otz-i u otz-o, mas-o y mas-i en com-
+posición, etc.) representa un fenómeno relativamente reciente, como indica
+la propensión del sardo a explotarla cuando la raíz latina acaba en conso-
+nante ( > gútturu, quatt(u)or > báttoro, sex > sese). Y analizando los
+resultados obtenidos por la reconstrucción se deduce claramente que el pa-
+leosardo era una lengua aglutinante, que permitía la fusión de morfemas sin
+indicaciones flexionales de ningún tipo, como se desprende de los pocos
+ejemplos siguientes:
+
+     otz + is: otz + is-ai
+     otz + lok: lok + otz-ai
+     ov + ol: ov + ol-ai
+     ost + ol: ost + ol-ai
+     ov + ost + ol: ov + ost + ol-ai
+     mas + lok: masi + logi
+     dur + mel: duru + nele
+
+     Llegamos así a la última fase, permitida por el método: la comparación
+con raíces de otras lenguas con el mismo tipo lingüístico.
+
+5. PALEOSARDO Y PRE-PROTO-EUSKARA
+      Tras la reconstrucción la comparación: esta fórmula, hemos visto, nos
+obliga a desechar cualquier papel jugado por el azar. Y ha sido manteniendo
+esta premisa que, con sorpresa de quien escribe (o sea sin apriorismos), nos
+encontramos con un número tan nutrido de bases morfológicas productivas
+paralelas en paleosardo y en euskara (reconstruido y actual, ya explicaré por
+qué), que resultaría poco honesto no admitir que tales coincidencias se pue-
+den resolver únicamente con el recurso a evoluciones morfológicas hereda-
+das por ambas lenguas. Entre las bases más llamativas con semántica euské-
+rica confirmada por los referentes toponímicos sardos, ciñiéndome aquí
+sólamente a pocos ejemplos, mencionaré: aran (haran ‘valle’), baso/maso,
+
+52                                                      ActPal XI = PalHisp 13
+                         Paleosardo: un nuevo Stammbaum
+berri/birri ‘nuevo’, des/le(i)s (le(i)ze ‘barranco, sima’), (do)dol (odol ‘[color
+de la] sangre; sangu), don/dog/lok/log/toki, dur/lur (lur ‘tierra’), gon-i
+(goi ‘altura’), kor/gorri (gorri ‘rojo’), mele (bel-tz ‘negro’), lats (lats ‘ria-
+chuelo’), (ni)nin (ihintz, intz ‘escarcha, hielo en alta montaña’), ola (olha
+‘cabaña primitiva, de pastores, hecha con base de piedra y techo de hojas y
+ramos’), orri y su derivado osto (horri, hosto ‘hoja, hojarasca’), otz (hotz
+‘frío’), ur (hur ‘agua’). Algunos compuestos paleosardos no habrían podido
+quedar descifrados correctamente sin el auxilio de la excelente reconstruc-
+ción llevada a cabo por el amigo Joseba Lakarra en los últimos 15 años. Así,
+[badde] úr+bar-a (badde = vallis) corresponde exactamente al compuesto
+reconstruído *hur-bar ‘agua dentro’, que sirve para explicar el actual hibar
+‘valle con río’. O nini-eri, un paraje de alta montaña completamente recu-
+bierto de nieve y hielo hasta la primavera, de *ni-nin, base reduplicante de
+ihin-tz ‘escarcha, hielo’.
+      Una vez aceptamos incondicionalmente el hecho de que tales coin-
+cidencias representan nada más y nada menos el hallazgo de cognados, habrá
+que explicar en primer lugar la coexistencia en sardo de formas reconstruídas
+y formas actuales (dur-e < *dur y lur-e < lur, además de numerosos com-
+puestos de ambas raíces; [fili < filix, -cem]kor y [fili]gorri ‘helecho rojizo’,
+cuyo manto caracteriza a muchos parajes típicamente sardos y cuya forma-
+ción equivalente neolatina es fílighe ruju) . Lo que nos lleva necesariamente
+a la hipótesis de un nuevo Stammbaum.
+
+6. NUEVO STAMMBAUM DEL VASCUENCE
+       Como en otras familias lingüísticas, una lengua que, por efecto de las
+leyes bartolianas de aislamiento y lateralidad, ha conservado estadios evolu-
+tivos arcaicos, substituídos por innovaciones en la lengua-madre, junto a
+evoluciones que siguen la pauta común establecida en el modelo ancestral e
+innovaciones autónomas, debe ocupar un puesto a parte en el árbol genealó-
+gico reconstruido. Para mí, ho nay duda de que el paleosardo representa un
+ramo de la lengua original que dio lugar al proto-vasco elaborado por Laka-
+rra, el cual se mantuvo vital en Cerdeña hasta la llegada de los Romanos en
+el 238 a.C. (como demuestran los numerosos híbridos del tipo filix, r ,
+mons + mele, kor/gorri). Esta hipótesis, afianzada por el método deductivo
+que está a la base, es la única que explica razonablemente los centenares de
+topónimos sardos (pero no olvidemos algunos lexemas asombradores, como
+golosti = v. gorosti ‘acebo’ u ospile = v. hozpil < hotz + bil ‘[lugar, viento]
+frío’, o también ilhun ‘oscuro’ e Ilune, un ‘desfiladero donde no llega la luz’
+de Dorgali). El diagrama siguiente resume la tesis que defiendo.
+
+
+
+
+ActPal XI = PalHisp 13                                                        53
+                                  Eduardo Blasco Ferrer
+
+                   1 Pre-Proto-Vascuence
+              Ë           Ì[Mesolítico - Neolítico antiguo]
+              2 Proto-Vascuence            Paleosardo
+  Ë             Ì          È
+                                           # [238 a.C.]
+3 Aquitano              Proto-Vascuence II
+[ca. III s. d.C.]       ËËÌÌ[ca. 800-900 d.C.]
+      #       4 Vasco (euskalkiak)
+
+(1) [PPV]: *e-dun-hur-i ‘agua que sale del terreno’
+(2) [PV I] = [PSd]: *hur-bar ‘agua dentro’ *dur ‘tierra’, *doni ‘acúmulo de tierra’,
+*ninin, ‘hielo, escarcha’, *dodol ‘rojo, color de la sangre’
+(3) [A] = [PSd]: lur ‘tierra’, kor/gor ‘rojo’, bai ‘río’, ilhun ‘sombrío’
+(4) [B] = [PSd]: (h)ibar ‘valle atravesado por un río’, lur, loi ‘barrizal, lodo’, (i)turri
+‘fuente, manantial’, baso ‘terreno con árboles’, gorri ‘rojo’, (h)otz ‘frío, lugar frío’.
+       Una vez hallada una respuesta correcta al origen de la lengua paleo-
+sarda, o sea una válida explicación diacrónica endógena, cabe preguntarse,
+en los límites de lo posible, cuál explicación exógena o protohistórica pro-
+dujo tal situación. En varias intervenciones he hecho notar que hay vestigios
+de toponomástica euskérica a lo largo de toda la cordillera pirenaica, si-
+guiendo algunos testimonios hasta la costa catalana y alcanzando Cerdeña
+(el caso de aran es uno de ellos, pero también hay mel < *bel y otros).10 A
+los datos lingüísticos se añaden los datos arqueológicos,11 y sobre todo los
+datos genéticos, que permiten descubrir un movimiento migratorio pre-
+proto-euskérico mesolítico/neolítico, que cubre el refugio vasco, la cordillera
+pirenaica y la parte centro-oriental de Cerdeña.12 Mi tesis “externa” (externe
+Sprachgeschichte) sostiene que pequeños grupos de pobladores pre-proto-
+euskéricos llegaron a Cerdeña entre el Mesolítico y el Neolítico antiguo, y
+allí se quedaron aislados y se difundieron (founder effect), con pocos aportes
+sucesivos, éstos siempre procedentes de la Península Ibérica, hasta la llegada
+de los fenicios. Fue también en ese último periodo que antecede la conquista
+romana cuando desembarcaron algunos núcleos de iberos, atraídos por las
+minas de obsidiana y plata (y uno de ellos dejó el único testimonio escrito en
+ibérico levantino hallado fuera de España y Francia meridional). En suma,
+un substrato fundamental y arcaico de lejano origen euskérico, más pocas
+integraciones ibéricas sucesivas, eso es lo que forjó el substrato paleosardo.
+Como repetía siempre Lakatos, para demoler esta hipótesis hay que buscar
+una nueva que explique mejor lo que no se puede simplemente descartar
+recurriendo al fácil manejo de las homofonías.
+————
+   10
+       Blasco Ferrer 2010a, 2010b. La hipótesis ya fue sostenida por J. Coromines, y hoy la
+aceptan también J. Gorrotxategi y J. Untermann, con útiles precisiones.
+   11
+       Tanda, Giuseppa 1998.
+   12
+       Pala et al. 2009.
+
+54                                                             ActPal XI = PalHisp 13
+                         Paleosardo: un nuevo Stammbaum
+                              BIBLIOGRAFÍA
+Blasco Ferrer 2010: E. Blasco Ferrer, “Ili/*nur y Cerecotes. Dos notas críti-
+     cas sobre onomástica y reconstrucción de prelenguas”, Revista de Fi-
+     loloxía Asturiana 9-10, 2009/10 131-161.
+Blasco Ferrer 2010: E. Blasco Ferrer, Paleosardo. Le radici linguistiche
+     della Sardegna neolitica, Berlin-New York 2010.
+Blasco Ferrer 2010b: E. Blasco Ferrer “Iberian ili and beles/meles, Basque
+     iri and bele, Palaeosardinian ili and mele/nele. New Horizons in Sub-
+     strata Research”, AGI 85.1, 2010, 54-60.
+Blasco Ferrer 2011: E. Blasco Ferrer, “Methode gegen Zufall. Prinzipien und
+     Erkenntnisse der Substrataforschung am Beispiel der Toponomastik im
+     Mittelmeer”, IF 116, 2011, 277-300.
+Haspelmath 2002: M. Haspelmath, Understanding Morphology, Oxford 2002.
+Lakatos 1970: I. Lakatos, “Science and successful prediction”, en: I. Lakatos,
+     A. Musgrave, Criticism and the Growth of Knowledge, Cambridge
+     1970, 1-50.
+López-Parra 2009: A. M. López-Parra, “In search of the Pre- and Post-Neolithic
+     genetic substrates in Iberia: evidence from Y-chromosome in Pyrenean
+     populations”, Annales of Human Genetics, 73, 2009, 42-53.
+Motterlini 1999: E. Motterlini (ed.), For and Against Method - Imre Lakatos
+     - Paul Feyerabend, Chicago 1999.
+Pala et alii 2009: M. Pala et alii, “Mithocondrial Haplogroup U5b3: a Distant
+     Echo of the Epipalaeolithic in Italy and the Legacy of the Early Sardini-
+     ans”, American Journal of Human Genetics 84.12, 2009, 1-8.
+Tanda 1998: G. Tanda, “Dalla Preistoria alla Storia”, en: M. Brigaglia (ed.),
+     Storia della Sardegna, Cagliari 1998, 25-75.
+Untermann 1990: J. Untermann, Monumenta Linguarum Hispanicarum. Bd.
+     III: Die iberischen Inschriften aus Spanien. 1. Literaturverzeichnis,
+     Einleitung, Indices, Wiesbaden 1990.
+
+
+
+
+                                                          Eduardo Blasco Ferrer
+                                                         Universidad de Cagliari
+                                                      correo-e: eblasco@libero.it
+
+
+
+                    Fecha de recepción del artículo: 30/10/2012
+                    Fecha de aceptación del artículo: 07/11/2012
+
+
+
+
+ActPal XI = PalHisp 13                                                        55
+     Eduardo Blasco Ferrer
+
+
+
+
+56                           ActPal XI = PalHisp 13
+                         Paleosardo: un nuevo Stammbaum
+
+
+
+
+                                    Golosti
+
+
+
+
+ActPal XI = PalHisp 13                                    57
+     Eduardo Blasco Ferrer
+
+
+
+
+            Ospile
+
+
+
+
+58                           ActPal XI = PalHisp 13
+                         Paleosardo: un nuevo Stammbaum
+
+
+
+
+                                     Ilune
+
+
+
+
+ActPal XI = PalHisp 13                                    59
+     Eduardo Blasco Ferrer
+
+
+
+
+         Badde Urbara
+
+
+
+
+            Ninieri
+
+
+
+
+60                           ActPal XI = PalHisp 13
+                         Paleosardo: un nuevo Stammbaum
+
+
+
+
+                                    Barúmini
+
+
+
+
+                                   Kerémule
+
+
+ActPal XI = PalHisp 13                                    61
+     Eduardo Blasco Ferrer
+
+
+
+
+62                           ActPal XI = PalHisp 13
+                         Paleosardo: un nuevo Stammbaum
+
+
+
+
+                                    Aranake
+
+
+
+
+                                Masiloghi-Oliena
+
+
+
+
+ActPal XI = PalHisp 13                                    63
+

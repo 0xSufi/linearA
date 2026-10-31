@@ -1,0 +1,100 @@
+{{Short description|Extinct language isolate indigenous to the island of Sardinia}}
+{{About|the ancient language of Sardinia|modern Sardinian|Sardinian language}}
+{{Infobox language
+|name=Paleo-Sardinian
+|nativename=Nuragic
+|region=[[Sardinia]]
+|ethnicity=[[Nuragic civilization|Ancient Sardinians]]
+| family = [[unclassified language|Unclassified]]
+|extinct= {{Citation needed span|''c.'' 2nd century AD|date=November 2023}}
+|familycolor=unclassified
+|iso3=none
+|glotto=none
+|map= 
+|map2=
+}}
+
+'''Paleo-Sardinian''', also known as '''Proto-Sardinian''' or '''Nuragic''', is a set of [[extinct language]]s spoken on the Mediterranean island of [[Sardinia#History|Sardinia]] by the ancient Sardinian population during the [[Nuragic civilization|Nuragic era]]. Starting from the Roman conquest of Sardinia and Corsica, a process of [[language shift]] took place, wherein Latin became the only language spoken by the islanders. Paleo-Sardinian is thought to have left traces in the island's [[onomastics]] as well as [[toponym]]s, which appear to preserve grammatical suffixes, and a number of words in the modern [[Sardinian language]].
+[[File:Nuraghic Tower under Dramatic Sky - panoramio.jpg|thumb|Monotower [[Nuraghe]]]]
+
+==Pre-Indo-European hypothesis==
+There is toponymic evidence suggesting that the Paleo-Sardinian language may have a connection to the reconstructed [[Proto-Basque]] and to the Pre-Indo-European [[Iberian language]] of Spain.<ref>Eduardo Blasco Ferrer, ed. 2010. ''Paleosardo: Le radici linguistiche della Sardegna neolitica'' (Paleosardo: The Linguistic Roots of Neolithic Sardinian). De Gruyter Mouton</ref> According to [[Max Leopold Wagner]]:
+<!--All of the blockquotes in this article should probably be shortened, would need a subject matter expert to do so-->
+{{blockquote|So e.g. ''sakkáyu'', -''a'', ''sakkáġġu'', -''a'' is in Sardinian a lamb or a goat of a year or a year and a half; brings to mind the [[Aragonese language|Aragonese]] ''segało'', [[Catalan language|Catalan]] ''sagall'', [[Béarnese dialect|Béarnese]] ''sigàlo'' 'goat of the same age', which my colleague [[Gerhard Rohlfs|Rohlfs]] combined with the Basque ''segaila'' 'a year old goat' which seems to be derived from the Basque ''sekail'', ''segail'' 'svelte', ''sakaildu'' 'décharner, maigrir'. Of course, not everything is equally certain, and the investigation must be continued and expanded. Naturally I am far from wanting to identify Sardinians and Basques, Sardinians and Iberians, I believe that one must always bear in mind that other influences may also have manifested themselves, long-standing Mediterranean influences, Ligurian and perhaps even Alpine influences. Certain coincidences between Sardinian and [[Albanian language|Albanian]] are also notable.<ref>{{Cite web|url=https://www.e-periodica.ch/cntmng?pid=rlr-001%3A1933%3A9%3A%3A437|title=Max Leopold Wagner, Osservazioni sui sostrati etnico-linguistici sardi|language= Italian|access-date=7 February 2023}}</ref>}}
+
+[[Massimo Pallottino]], referring to various authors such as Bertoldi, Terracini and Wagner, highlighted the following similarities between Sardinian, Basque and Iberian:
+
+{{blockquote|Various Sardinian onomastic elements recall Iberian place names, not only in the roots (which often have a pan-Mediterranean diffusion) but also in the morphological structure of the words, for example: Sardinian: ula-, olla-; Iberian: Ulla; Sardinian: paluca, Iberian: baluca; Sardinian: nora, nurra, Iberian: nurra; Sardinian: ur-pe, Iberian: iturri-pe.
+
+Added to this is a fact that, due to the number of concordances, cannot be considered casual and appears to be of the highest interest: the existence, that is, of specific analogies between elements of the lexical heritage of the Basque language and individual lexical relics or toponymic entries in Sardinia:
+
+Examples: Sardinian: aurri (black hornbeam); Basque: aurri (name of tree) Sardinian: bitti (little lamb); Basque: bitin (little goat); Sardinian: golosti (holly); Basque: gorosti (holly) Sardinian: sgiàgaru (dog); Basque: zakur (dog); Sardinian: mògoro (height); Basque: mokor (clod, trunk); Sardinian: òspile (small enclosure); Basque: ospel (shady place) Sardinian: orri, orrui; Basque: orri (juniper) Sardinian: usai, useis; Basque: usi (forest);
+
+The correspondences also extend to formative elements: for example -aga, which in Basque is used for toponyms with a collective meaning (harriaga-pile of stones from harri-stone) and which can explain the Sardinian type nuraghe compared to nurra (also the Iberian toponym Tarracone to the Sardinian maragoni).|La Sardegna nuragica, Massimo Pallottino, Ilisso edizioni, 1950, p. 96.}}
+
+Archaeologist [[Giovanni Lilliu]] hypothesized that the "Basque-Caucasian" idioms of the [[Bonnanaro culture]] replaced the previous languages of "pan-Mediterranean" type spoken by the preceding cultures.<ref>Giovanni Lilliu, La civiltà nuragica 1982, p.25</ref>
+
+[[Eduardo Blasco Ferrer]] concluded that the Paleo-Sardinian language developed on the island in the [[Neolithic]] as a result of prehistoric migration from the [[Iberian Peninsula]].{{sfn|Blasco-Ferrer|2010|p=161, 162}} In his analysis of the Paleo-Sardinian language, he finds only traces of Indo-European influence {{nbnd}} ''*ōsa'', ''*debel-'' and perhaps ''*mara'', ''*pal-'', ''*nava'', ''*sala'' {{nbnd}} which were possibly introduced in the Late [[Chalcolithic]] through Liguria.{{sfn|Blasco-Ferrer|2010|p=152, 161, 162}} Similarities between Paleo-Sardinian and [[Ligurian language (ancient)|Ancient Ligurian]] were also noted by [[Emidio De Felice]].<ref name=Argaiz>{{Cite journal|url=https://dialnet.unirioja.es/servlet/articulo?codigo=26247|title=Mary Carmen Iribarren Argaiz, ''Los vocablos en-rr-de la lengua sarda: Conexiones con la península ibérica''|journal=Fontes Linguae Vasconum: Studia et Documenta |year=1997 |volume=29 |issue=76 |pages=335–354 |language=Spanish|access-date= 8 January 2023|last1=Argaiz |first1=Mary Carmen Iribarren |doi=10.35462/flv76.2 |doi-access=free }}</ref> Blasco Ferrer stated:
+
+{{blockquote|The results thus obtained have shed light on the true nature of the Paleo-Sardinian substratum, that is, of an agglutinative language, which shows clear structural correspondences with the Paleo-Hispanic languages, in particular with the reconstructed Paleo-Basque and with Iberian. [...] The investigation highlights for the first time the stratified components of the pre-Semitic (Phoenician-Punic) Paleo-Sardinian substratum, that is, a primary Paleo-Basque and Iberian component, plus two minor components, one [[Giacomo Devoto|Peri-Indo-European]] and one Paleo-Indo-European<ref>{{Citation|url=http://www.unica.it/pub/7/show.jsp?id=13442&iso=702&is=7|title=Il libro dello studioso catalano sulle radici linguistiche del neolitico isolano Paleosardo, ecco quali sono le sue origini|language=Italian|access-date=27 February 2017}}</ref>}}
+
+However, for the linguist and [[glottologist]] Giulio Paulis, the Basque language is not helpful in the interpretation of the toponymic heritage of Paleo-Sardinian origin.<ref name=Porcaro>{{citation|url=https://www.academia.edu/resource/work/17043803|title=Sulla Sardegna preromana|accessdate=2 February 2023}}</ref>
+
+Bertoldi and Terracini propose that the common suffix ''-ara'', stressed on the [[antepenult]], was a plural marker, and they indicated a connection to Iberian or to the Paleo-Sicilian languages.{{citation needed|date=May 2011}} Terracini claims a similar connection for the suffixes ''-ànarV, -ànnarV, -énnarV,''and'' -ònnarV'', as in the place name ''[[Bonnanaro|Bonnànnaro]]''. The suffix''-ini'' also seems to be characteristic, as in the place name ''[[Barumini|Barùmini]]''. Infixes ''-arr-, -err-, -orr-, ''and'' -urr-'' have been claimed to correspond to the North African [[Numidia]] (Terracini), to the Basque-speaking Iberia and [[Gascony]] (Wagner, Rohlfs, Blasco Ferrer, Hubschmid), and to southern Italy (Rohlfs).
+
+The non-Latin suffixes ''-ài, -éi, -òi,'' and'' -ùi'' survive in modern place names based on Latin roots. Terracini sees connections to [[Berber languages|Berber]]. Bertoldi sees an [[Anatolian languages|Anatolian]] connection in the endings ''-ài, -asài'' (similar claims have been made of the [[Elymians]] of Sicily). A suffix ''-aiko'' is also common in Iberia. The tribal suffix ''-itani, -etani'', as in the [[Sulcitani]], has also been identified as Paleo-Sardinian.
+
+Several linguists, including Bertoldi, Terracini, Wagner, and Hubschmid,{{sfn|Heinz Jürgen Wolf|1998|p=20}} proposed various linguistic layers in prehistoric Sardinia.<ref name=Argaiz /> The oldest {{endash}} pan-Mediterranean {{endash}} was widespread in the Iberian Peninsula, France, Italy, Sardinia, and North Africa. The second {{endash}} [[Dené–Caucasian languages|Hispano-Caucasian]] {{endash}} would explain the similarities between Basque and Paleo-Sardinian, and the third {{endash}} Ligurian.<ref name=Argaiz />
+
+== Etruscan-Nuragic connection==
+The linguist Massimo Pittau<ref>Pittau, La lingua sardiana o dei protosardi, Cagliari 2001.</ref> argues that the Paleo-Sardinian language and the [[Etruscan language]] were closely linked, as he argues that they were both emanations of the Anatolian branch of Indo-European. According to Pittau, the "Nuragics" were of [[Lydians|Lydian]] origin who imported their Indo-European language to the island, pushing out the Pre-Indo-European languages spoken by the [[Pre-Nuragic Sardinia|Pre-Nuragic peoples]], but this hypothesis does not enjoy consensus.<ref name=Belfiore2020>{{cite journal|last1=Belfiore |first1=Valentina |date=May 2020 |title=Etrusco |journal=Palaeohispanica. Revista sobre lenguas y culturas de la Hispania Antigua |language=it |issue=20 |pages=199–262 |doi=10.36707/palaeohispanica.v0i20.382 |doi-access=free |s2cid=243365116 |issn=1578-5386}}</ref> The Etruscan language is believed to be neither Indo-European nor related to the Anatolian languages nor to the Paleo-Sardinian language. The consensus among scholars is that Etruscan is only related to the [[Rhaetic language]] spoken in the Alps and to the language attested by a few inscriptions found on the island of [[Lemnos]].<ref name=Woodard2004>{{cite book |last=Rix |first=Helmut |author-link=Helmut Rix |editor-last=Woodard |editor-first=Roger D. |date=2004 |url=https://archive.org/details/cambridgeencyclo0000unse_t8o9 |url-access=registration |chapter=Etruscan |chapter-url=https://archive.org/details/cambridgeencyclo0000unse_t8o9/page/944 |title=The Cambridge Encyclopedia of the World's Ancient Languages|publication-place=Cambridge |publisher=Cambridge University Press |pages=943–966 |isbn=978-0-521-56256-0}}</ref><ref name=PFreeman>{{cite journal |last1=Freeman |first1=Philip |title=The Survival of the Etruscan Language |journal=Etruscan Studies |date=1999 |volume=6 |issue=1 |pages=75–84 |doi=10.1515/etst.1999.6.1.75 |s2cid=191436488 |url=https://scholarworks.umass.edu/etruscan_studies/vol6/iss1/2/ |url-access=subscription }}</ref><ref name=Wallace2010>{{cite book |last1=Wallace |first1= Rex E.|author-link1=Rex E. Wallace |author-mask1= |author-mask2= |author-mask3= |author-mask4= |author-mask5= |name-list-style= |translator-last1= |translator-first1= |translator-link1= |translator-last2= |translator-first2= |translator-link2= |display-translators= |translator-mask1= |translator-mask2= |year=2010 |orig-year= |chapter=Italy, Languages of |script-chapter= |trans-chapter= |chapter-format= |editor1-last=Gagarin |editor1-first=Michael |display-editors= |title=The Oxford Encyclopedia of Ancient Greece and Rome |script-title= |trans-title= |url-access=|location=Oxford, UK |publisher=Oxford University Press |pages=97–102 |no-pp= |doi=10.1093/acref/9780195170726.001.0001 |isbn=978-0-19-517072-6 |quote=Etruscan origins lie in the distant past. Despite the claim by Herodotus, who wrote that Etruscans migrated to Italy from Lydia in the eastern Mediterranean, there is no material or linguistic evidence to support this. Etruscan material culture developed in an unbroken chain from Bronze Age antecedents. As for linguistic relationships, Lydian is an Indo-European language. Lemnian, which is attested by a few inscriptions discovered near Kaminia on the island of Lemnos, was a dialect of Etruscan introduced to the island by commercial adventurers. Linguistic similarities connecting Etruscan with Raetic, a language spoken in the sub-Alpine regions of northeastern Italy, further militate against the idea of eastern origins. |mode= }}</ref>
+
+Some examples of Nuragic names of Indo-European origin might be:<ref>Massimo Pittau, [http://www.pittau.it/Sardo/indoeuropeo.html#:~:text=saurra%20%C2%ABumidit%C3%A0%20della%20notte%2C%20brina,relitto%20sardiano%20o%20nuragico%2C%20probabilm. Appellativi nuragici di matrice indoeuropea]</ref>
+*{{lang|sro|calambusa}} «sprig of cherry tree with fruits» ([[Osini]]), probably Sardian or Nuragic relict [suff. Aegean-Anatolian {{lang|und|-ús}} (s) a], perhaps to compare – not derive – with the Greek {{Transliteration|grc|kaláme}} «cane, stem» (Indoeur.).
+*{{lang|sc|népide, nébide, nébida, nébidi}} "fog" ([[Barbagia]] and southern Sardinia); Sardian or Nuragic relict, to be compared – not derived – with the Greek {{Transliteration|grc|néphos}} «fog» (Indoeur.) (LISPR).
+*{{lang|src|saurra}} «humidity of the night, frost, dew» (Log.), toponyms {{lang|sc|Saurrecci}} ([[Guspini]]), {{lang|sc|Zaurrái}} ([[Isili]]), {{lang|sc|Aurracci}} ([[Ussassai]]), {{lang|sc|Urracci}} (Guspini) (suffixes and accent); Sardian or Nuragic relict, probably to compare – not derive – with a [[Metathesis (linguistics)|metathesis]], with Lat. {{lang|la|ros, roris}}, [[Lithuanian language|Lithuanian]] {{lang|lt|rasà}}, ant. Slavic {{lang|sla|rose}}, [[Vedic]] {{Transliteration|vsn|rasá}} «dew» and with the [[Sanskrit]] {{Transliteration|sa|rásah}} «humidity» (DELL) and therefore Indo-European. (corrige DILS, LISPR).
+
+Some scholars attribute a "Rhaetian-Etruscoid" strand with the suffix -èna that characterizes a series of toponyms in central Italy (Tuscany, Umbria, Tuscia and Marsica) and in Veneto, passing through [[Emilia (region)|Emilia]] and [[Romagna]]. The presence of this suffix is attested, at least since the Middle Ages, also in southern Corsica and in the eastern coast of Sardinia (Gallura, Barbagia, Ogliastra), e.g., Arzachèna, Lugulèna, etc.<ref>Mauro Maxia, Toponimi ricorrenti nel Mediterraneo occidentale, 2008, p.221-227</ref>
+
+==Other hypotheses==
+[[File:Etnie_Nuragiche-2.svg|thumb|200px|Nuragic populations, ancient tribes of [[Sardinia]], speakers of Paleo-Sardinian language or languages are shown in yellow and red.]]
+Archeologist Giovanni Ugas suggested that the three main Nuragic populations (''Balares'', ''Corsi'' and ''Ilienses'') may have had separate origins and spoke different languages:
+
+*the ''[[Balares]]'' from the Iberian Peninsula or Southern France and thus of either non-Indo-European (Proto-Iberian) or Indo-European origin, linked to the [[Beaker culture]].{{sfn|Ugas|2005|p=18}}{{sfn|Ugas|2005|p=29}}
+*The ''[[Corsi people]]'' from the northeast may be of Ligurian origin.
+*The ''[[Ilienses|Iolaei/Ilienses]]'', who inhabited the southern plains and present-day Barbagia, likely would have spoken a pre-Indo-European language, possibly similar to [[Minoan language|Minoan]] and other languages of that area.{{sfn|Ugas|2005|p=255}}
+
+The common subdivision of modern Sardinian into the three dialects of [[Gallurese language|Gallurese]], [[Logudorese]], and [[Campidanese]] might reflect that multilingual substratum.{{sfn|Ugas|2005|p=253}} Other Paleo-Sardinian tribes of possible Indo-European stock were the [[Lucuidonenses]] from the north of the island{{efn|May originally be from Provence, France, where the toponym [[Lugdunum]] is attested.}}, and the [[Siculensi]] from the [[Sarrabus]] region.{{efn|Perhaps related to the [[Siculi]] from Sicily}}{{sfn|Ugas|2005|p=254}}
+==See also==
+*[[Paleo-Corsican language]]
+*[[Pre-Nuragic Sardinia]]
+*[[Nuragic civilization]]
+*[[List of ancient Corsican and Sardinian tribes]]
+*[[History of Sardinia]]
+*[[Prehistory of Corsica]]
+==Notes==
+{{notelist}}
+
+==References== 
+{{reflist|2}}
+
+==Further reading==
+*Alberto G. Areddu, ''Le origini albanesi della civiltà in Sardegna'', Naples, Grafica Elettronica, 2007.
+*Alberto G. Areddu, Un'ipotesi balcanica per il Nuragico, ''Quaderni di Semantica'' X 2024, 78-134.PDF https://www.academia.edu/164946385/Unipotesi_balcanica_per_il_Nuragico
+* {{cite book |first=Eduardo |last=Blasco-Ferrer |title=Paleosardo: Le radici linguistiche della Sardegna neolitica |trans-title=Paleosardo: The Linguistic Roots of Neolithic Sardinian |language=it |publisher=De Gruyter Mouton |date=2010}}
+*Johannes Hubschmid, ''Sardische Studien'', Bern, 1953.
+*Massimo Pittau. ''La lingua sardiana o dei Protosardi'', Cagliari: Ettore Gasperini, 2001.
+*Giulio Paulis, ''I nomi di luogo in Sardegna'', Sassari, 1987.
+*Giulio Paulis. "Il paleosardo: retrospettive e prospettive", ''Aion: Annali del Dipartimento di Studi del Mondo Classico e del Mediterraneo Antico — Sezione linguistica'' 30, no. 4 (2010): 11-61.
+*{{cite book|first=Giovanni|last=Ugas|title=L'Alba dei Nuraghi |location=Cagliari |year=2005|publisher= Fabula editrice|isbn=88-89661-00-3|oclc=462763778}}
+* {{citation |author=Heinz Jürgen Wolf |title=Toponomastica Barbaricina |publisher=Nuoro |date=1998}} 
+* {{cite journal| last1 = Ong | first1 = Brenda Man Qing | first2= Francesco | last2= Perono Cacciafoco | date = 2022 | title = Unveiling the Enigmatic Origins of Sardinian Toponyms| journal = Languages | volume = 7 | issue = 2 | page = 131 | doi = 10.3390/languages7020131 | doi-access=free| hdl = 10356/159558 | hdl-access = free }}
+* {{Cite book |title=The pre‑Roman elements of the Sardinian lexicon |first=Cid |last=Swanenvleugel |publisher=LOT Publications |isbn=978-94-6093-472-8 |date=2025 |url=https://www.lotpublications.nl/the-preroman-elements-of-the-sardinian-lexicon}}
+
+{{Eurasian languages}}
+
+[[Category:Extinct languages of Europe]]
+[[Category:Unclassified languages of Europe]]
+[[Category:Languages of Sardinia]]
+[[Category:Ancient peoples of Sardinia]]
+[[Category:Pre-Indo-European languages]]

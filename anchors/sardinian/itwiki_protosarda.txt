@@ -1,0 +1,172 @@
+{{Lingua
+|colore = #DDF
+|nome = Lingua/e protosarda/e
+|nomenativo = 
+|regione = [[Sardegna]]
+|periodo = ipoteticamente tra il II millennio a.C. e il IV secolo d.C.
+|scrittura = 
+|tipologia = <!--Filogenesi (inserisci solo quelli necessari)-->
+|fam1 = [[Lingua isolata]]
+|fam2 = '''Lingua protosarda'''
+<!--Codici di classificazione-->|iso1 = 
+|iso2 = 
+|iso3 = 
+|sil = 
+|estratto = 
+|traslitterazione = 
+|codice = 
+|mappa = Area of Tyrsenian languages (Rhaetian, Etruscan, Lemnian), Paleo-Corsican and Paleo-Sardinian languages..jpg
+|didascalia = [[Lingue tirreniche|Lingue tirseniche]], [[lingua paleocorsa]] e lingua paleosarda.
+}}
+
+La '''lingua protosarda''' (o '''paleosarda''' o '''nuragica'''; raramente ''sardiana'') è la lingua o l'insieme delle lingue parlate dagli [[Protosardi|antichi Sardi]] durante il [[civiltà nuragica|periodo nuragico]], prima che la [[conquista romana della Sardegna]] diffondesse il [[lingua latina|latino]] nell'[[Sardegna|isola]].<ref>{{cita web|url=http://www.sardegnacultura.it/linguasarda/storia/linguaromanza.html|titolo=Il sardo lingua romanza|sito=SardegnaCultura.it|accesso=2 novembre 2017}}</ref>
+
+==L'assenza di attestazioni certe e il problema della ricostruzione==
+[[File:Nuraghe village.JPG|miniatura|[[Su Nuraxi]] di [[Barumini]]]]
+Non essendo mai stato identificato con certezza alcun reperto mostrante iscrizioni riconducibili a una qualche lingua nuragica, la maggior parte degli studiosi tende a sostenere che gli antichi popoli nuragici non facessero uso della [[scrittura]]<ref>Zucca, R. (2012). Storiografia del problema della ‘scrittura nuragica’. Bollettino Di Studi Sardi, 5, 5-78. https://doi.org/10.13125/bss-4805</ref>. Il fatto che l'antica lingua (o la famiglia linguistica) protosarda dell'età nuragica sia stata soppiantata da millenni dal latino ha reso ancora più difficile la ricostruzione dell'antico idioma. In mancanza di dati certi, vari studiosi e ricercatori hanno formulato negli anni, sulla base dei relitti di tale lingua, una serie di ipotesi esposte di seguito.
+
+==Ipotesi preindoeuropee==
+Partono dal presupposto che i nuragici fossero prevalentemente un'evoluzione di un'originaria popolazione autoctona stanziata sull'isola almeno dal [[neolitico]].
+
+[[Benvenuto Aronne Terracini|Benvenuto Terracini]], nella sua opera ''Osservazioni sugli strati più antichi della toponomastica sarda'', del 1927, illustrò la sua teoria secondo la quale la Sardegna antica fosse suddivisa in due aree linguistiche, una meridionale afro-iberica e una settentrionale [[Lingua retica|reto]]-ligure. Suffissi di tipo afro-iberico (riscontrabili sia fra le [[Lingua berbera|lingue berbere]] che fra quelle basco-iberiche) sarebbero i suffissi -''itan'', ''-'ir'', ''-'il'', ''-àr'', ''-'ar'' e ''-'in''. Voci quali ''pala'', ''bruncu'', ''mara'' legherebbero invece la Sardegna alle terre dell'[[Italia settentrionale]] e della [[Gallia]].
+
+Uno dei più importanti studiosi della [[lingua sarda]], il linguista [[Germania|tedesco]] [[Max Leopold Wagner]] (1880-1962), concluse, sulla base di studi incentrati soprattutto sui toponimi e sui fitonomi sardi pre-latini, che il protosardo doveva essere una lingua mediterranea preindoeuropea, affine alle lingue iberiche e berbere e altre di matrice incerta<ref>{{Cita|Eduardo Blasco Ferrer (2010)|p. 51|Blasco Ferrer}}.</ref>; lo stesso Wagner individuò al tempo stesso alcuni elementi di correlazione con le [[lingue paleobalcaniche]].
+
+{{Citazione|Così p. es. sakkáyu, -a, sakkaggu, -a è in Sardegna un agnello o un capretto di un anno o un anno e mezzo; fa ricordare l'[[Lingua aragonese|aragon]]. segalo, [[Lingua catalana|catal]]. sugali, [[Dialetti della lingua occitana|bearn]]. sigàlo «capra della stessa età », che il collega [[Gerhard Rohlfs (filologo)|Rohlfs]] ha combinato col [[Lingua basca|basco]] seguila «chèvre d'un an» che pare essere derivato dal basco seliail, segai! «svelte», safaildu «décharner, maigrir». Certo non tutto è ugualmente sicuro, e l'indagine deve venir continuata ed ampliata. Naturalmente sono lontano dal volere identificare sardi e baschi, sardo ed iberico, credo anzi che si deve sempre tener presente che anche altri influssi si possono avere manifestati, influssi mediterranei di vecchia data, influssi liguri e forse perfino anche alpini. Sono notevoli anche certe coincidenze fra i parlari sardi e l'[[Lingua albanese|albanese]]|Max Leopold Wagner, Osservazioni sui sostrati etnico-linguistici sardi, 1933}}
+
+Lo [[svizzero]] [[Johannes Hubschmid]] (1916-1995), il più noto studioso degli elementi di [[sostrato (linguistica)|sostrato]], si espresse per sei stratificazioni<ref name=Wolf>{{Cita|Heinz Jürgen Wolf|p. 20|Wolf}}.</ref>; la sua analisi è stata ripresa nel saggio introduttivo di [[Giulio Paulis]].{{Chiarire}}
+
+[[Massimo Pallottino]] (1909-1995), rifacendosi a diversi autori quali Bertoldi, Terracini e lo stesso Wagner, mise in evidenza le seguenti similitudini fra il sardo, il basco e l'[[Lingua iberica|iberico]]:
+
+{{Citazione|Diversi elementi onomastici sardi richiamano a nomi di luogo iberici, non soltanto nelle radici (che spesso hanno una diffusione panmediterranea) ma anche nella struttura morfologica delle parole, per esempio: sardo: ''ula-'', ''olla-''; iberico: ''Ulla''; sardo: ''paluca'', iberico: ''baluca''; sardo: ''nora'', ''nurra'', iberico: ''nurra''; sardo: ''ur-pe'', iberico: ''iturri-pe''.
+
+A ciò si aggiunge un fatto che, per il numero delle concordanze, non può assolutamente considerarsi casuale e appare di altissimo interesse: l'esistenza, cioè, di specifiche analogie tra elementi del patrimonio lessicale della lingua basca e singoli relitti lessicali o voci toponomastiche sarde:
+
+Esempi:
+*sardo: ''aurri'' (carpino nero); basco: ''aurri'' (nome di albero)
+*sardo: ''bitti'' (agnellino); basco: ''bitin'' (capretta);
+*sardo: ''golosti'' (agrifoglio); basco: ''gorosti'' (agrifoglio)
+*sardo: ''sgiàgaru'' (cane); basco: ''zakur'' (cane);
+*sardo: ''mògoro'' (altura); basco: ''mokor'' (zolla, tronco);
+*sardo: ''òspile'' (piccolo chiuso); basco: ''ospel'' (luogo ombroso)
+*sardo: ''orri'', ''orrui''; basco: ''orri'' (ginepro)
+*sardo: ''usai'', ''useis''; basco: ''usi'' (bosco);
+
+Le corrispondenze si estendono anche a elementi formativi : per esempio -aga, che in basco si impiega per toponimi con significato collettivo (''harriaga'' petraia da ''harri'' pietra) e che può spiegare il [[tipo]] sardo ''nuraghe'' rispetto a ''nurra'' (anche il toponimo iberico ''Tarracone'' al sardo ''maragoni''). |''La Sardegna nuragica'', Massimo Pallotino - a cura di Giovanni Lilliu. Ilisso edizioni, 1950, pag 96.}}
+Pallottino fa inoltre notare che il termine ''mògoro'' si ritrova con lo stesso significato anche nell'area balcanico-danubiana e costituisce un relitto pre-indoeuropeo di tale area<ref>''La Sardegna nuragica'', Massimo Pallotino - a cura di Giovanni Lilliu, Ilisso edizioni, 1950, pag 96.</ref>:
+
+*sardo: ''mògoro'' «altura»
+*albanese: ''magulë'' «mucchio»
+*romeno: ''măgură'' (dial. ''măgulă'') «collina, poggio»
+
+[[Emidio De Felice]] evidenziò alcune caratteristiche simili tra il paleosardo e il [[Lingua ligure antica|ligure antico]]<ref>{{cita web|url=https://dialnet.unirioja.es/servlet/articulo?codigo=26247|titolo=Mary Carmen Iribarren Argaiz, ''Los vocablos en-rr-de la lengua sarda: Conexiones con la península ibérica''|accesso= 2 dicembre 2022}}</ref>, lingua di classificazione incerta, pre-indoeuropea o indoeuropea.
+
+A parere dell'archeologo [[Giovanni Lilliu]] (1914-2012), gli idiomi di tipo "[[Lingue dene-caucasiche|basco-caucasico]]", delle genti [[Cultura di Bonnanaro|Bonnanaro]], andarono a sostituire i linguaggi precedenti, di tipo pan-mediterraneo<ref>Giovanni Lilliu, ''La civiltà nuragica'' 1982, p.25</ref>.
+
+{{Citazione|I glottologi hanno interpretato alcuni vocaboli del loro remoto parlare, sopravvissuti nell'onomastica e nella toponomastica isolane, come
+residui di una forma di linguaggio successiva a quella panmediterranea
+delle genti di [[Cultura di Ozieri|Ozieri]].|Giovanni Lilliu, Civiltà nuragica: origine e sviluppo, 1983<ref>{{cita web|url=https://www.persee.fr/doc/efr_0000-0000_1983_act_67_1_2467|titolo=Giovanni Lilliu, Civiltà nuragica: origine e sviluppo, 1983|accesso=2 dicembre 2022}}</ref>}}
+
+Il [[linguista]] tedesco [[Heinz Jürgen Wolf]], dall'analisi della ricorrenza di determinati suffissi e in virtù di una particolare struttura sillabica, era giunto alla conclusione che la lingua paleosarda doveva essere di tipo non-indouropeo e di origine sconosciuta<ref name=Wolf />.
+
+[[File:Mapa llengües paleohispàniques-ang.jpg|thumb|In verde la distribuzione geografica del basco e dell'iberico nella [[penisola iberica]] in epoca protostorica]]
+Secondo il [[linguista]] catalano [[Eduardo Blasco Ferrer]] (1956-2017), i primi Sardi sarebbero giunti in epoca [[Paleolitico superiore|paleolitica]] e [[Neolitico|neolitica]] dall'area iberica e sarebbero stati successivamente raggiunti, nel tardo [[calcolitico]], da deboli influssi indoeuropei pervenuti attraverso l'area [[Liguri|ligure]]<ref>{{Cita|Eduardo Blasco Ferrer (2010)|p. 152|Blasco Ferrer}}.</ref>, che lasciarono alcune tracce nel protosardo (es: la radice *''ausa'' ~ ''ōsa'' e il [[lessema]] ''debel(is)''<ref>{{Cita|Eduardo Blasco Ferrer (2010)|p. 165|Blasco Ferrer}}.</ref>). Blasco Ferrer conclude che: {{Citazione|i risultati così ottenuti hanno gettato luce sulla vera natura del sostrato paleosardo, ossia di una lingua di tipo agglutinante, che mostra palesi corrispondenze strutturali con le lingue paleoispaniche, in particolare con il [[Lingua proto-basca|paleobasco]] ricostruito e con l'iberico.[...] Nell'indagine si mettono in evidenza per la prima volta le componenti stratificate del sostrato paleosardo pre-semitico ([[Lingua fenicia|fenicio-punico]]), vale a dire una componente primaria paleobasca e iberica, più due componenti minori, una [[Giacomo Devoto#Gli studi|periindeuropea]] e una paleoindeuropea»}}
+La tesi di Blasco Ferrer è stata contestata dal linguista e glottologo [[Michele Loporcaro]]<ref name=Porcaro>{{cita web|url=https://www.academia.edu/resource/work/17043803|titolo=Sulla Sardegna preromana|accesso=2 febbraio 2023}}</ref>. Per Giulio Paulis "''il basco non è di grande aiuto nell’interpretazione del ricchissimo patrimonio toponomastico di origine paleosarda''"<ref name=Porcaro />.
+
+== Ipotesi indoeuropee ==
+Si basano sul presupposto che la civiltà e la lingua nuragica fossero prevalentemente frutto dell'evoluzione della cultura di una popolazione alloctona pervenuta in Sardegna dall'area indoeuropea.
+
+'''Ipotesi sardo-balcanica'''
+
+Il linguista Alberto Areddu sviluppando l'idea che il popolo del mare dei Shardana fosse di origine illirica, sulla base di diversi elementi lessicali - concordemente riconosciuti come appartenenti al sostrato - ha sostenuto che si debba parlare per la Sardegna antica e in particolare per le zone più conservative dell'isola, l'Ogliastra e la Barbagia, di un ramo particolare dell'indoeuropeo, che manifesta appunto forti corrispondenze formali e semantiche con le poche testimonianze dell'illirico (o del trace) e soprattutto con la loro odierna continuazione linguistica, l'albanese; le concordanze sono poi estese a diversi toponimi e microtoponimi di area centrale; ad esempio lo studioso fornisce le seguenti comparazioni:<ref name="academia.edu">{{Cita libro|nome=Alberto G.|cognome=Areddu|titolo=LINGUA PROTOSARDA|url=https://www.academia.edu/59052790/LINGUA_PROTOSARDA|accesso=4 dicembre 2025}}</ref>
+
+sardo: ''alase'' 'agrifoglio, pungitopo, gramigna' (in sardo: ''laruspinosu'' 'alloro spinoso') = albanese ''halë'' ‘lisca; resta (di cereali); ago di conifere; pino nero’, ''halëz'' ‘arista o resta della spiga; scheggia’<ref name="academia.edu"/>
+
+sardo ''amadrina'' 'cerva' = alb. ''drenje, drenushe'' 'cerva'<ref name="academia.edu"/>
+
+sardo ''càstia'' 'rete per raccogliere paglia' = alb. kashtë ‘paglia’
+
+sardo: ''curma'' 'erba aglio; Ruta graveolens' (in sardo erba de sos bermes 'erba dei vermi') = alb. ''krym'' 'verme'<ref name="academia.edu"/>
+
+sardo ''drèddula'' 'edera' = alb. ''dredhëz'' 'edera' * sardo:<ref name="academia.edu"/>
+
+sardo d''ròb(b)alu'' 'intestino dei suini' = alb.''droboli'' ‘budella, visceri del bestiame tutti’ (che risulta prestito slavo, dal macedone drebolija (дреболиjа) ‘minutaglia’, o dal bulgaro regionale drobolina (дроболина) ‘budella tritata, affettata; macchia’, ma cfr. anche i toponimi traci Drobeta, Drubeta) *<ref name="academia.edu"/>
+
+sardo ''duri'' 'fusto d’albero, coi rami accorciati utilizzato come appenditoio negli ovili'= alb. ''druri'' 'legno, bastone, palo'<ref name="academia.edu"/>
+
+===Ipotesi sardo-etrusca===
+Il linguista [[Massimo Pittau]] sostiene che la lingua protosarda o ''sardiana'' e quella [[Lingua etrusca|etrusca]] fossero strettamente legate, essendo entrambe emanazioni del [[Lingue anatoliche|ramo anatolico]] dell'indoeuropeo. Secondo l'autore i "nuragici" erano una popolazione [[Lidia|lidica]] che importò sull'isola la propria lingua di tipo indoeuropeo, la quale si andò a sovrapporre ad una lingua preesistente di tipo pre-indoeuropeo parlata dalle popolazioni [[Sardegna prenuragica|pre-nuragiche]]<ref>{{Cita|Massimo Pittau (2018)|pp. 5-6|Pittau}}.</ref>; le concordanze rilevate dal Pittau investono in realtà un quadro più ampio della stessa area lidica, dato che si estendono, in modo non dirimente, più spesso a tutta l'area egeo-anatolica. Tuttavia, le tesi di Pittau sul sostrato paleosardo, spiegato con il ricorso all'etrusco, non hanno mai trovato favore nella comunità scientifica.<ref>{{Cita pubblicazione|autore=Eduardo Blasco Ferrer|autore2=|autore3=|titolo=Paleosardo: sostrati e toponomastica, in E. Blasco Ferrer, P. Koch, D. Marzo, Manuale di linguistica sarda|città=Berlin-Boston|editore=de Gruyter|anno=2017|pp=67-84, a p. 72}}</ref><ref>Helmut Rix, ''Etruscan'', in The Cambridge Encyclopedia of the World’s Ancient Languages, ed by R.D. Woodard, 943–966. Cambridge: Cambridge University Press.</ref><ref>Enrico Benelli, ''Etrusco. Lingua, scrittura, epigrafia'' . Aelaw Booklet. Zaragoza: Prensas de la Universidad de Zaragoza, 2020</ref><ref>Valentina Belfiore, ''Etrusco'', Palaeohispanica 20: 199-262, 2020.</ref>
+
+Appellattivi nuragici/sardiani di matrice indoeuropea secondo Pittau sarebbero per esempio<ref>{{cita web|url=http://www.pittau.it/Sardo/indoeuropeo.html|titolo=Appellativi nuragici di matrice indoeuropea|autore=Massimo Pittau|wkautore=Massimo Pittau|data=24 marzo 2017}}</ref>:
+[[File:Atriplex halimus kz13.jpg|thumb|Atriplex halimus]]
+{{Citazione|''calambusa'' «rametto di [[ciliegio]] con i frutti» [[Ulassai]] e [[Osini]], probabilmente relitto sardiano o nuragico [suff. egeo-anatolico -ús(s) a], forse da confrontare – non derivare - con il [[Lingua greca|greco]] ''kaláme'' «canna, stelo» (indoeur.).
+
+''élimu/a'', ''èlamu'', ''èlema/e'', ''éluma'', ''èlma'', ''èramu'', ([[Lodè]], [[Posada]]) sèlema «[[Atriplex halimus|àlimo]]» (Atriplex halimus L.), relitto sardiano o nuragico, da confrontare – non derivare - con il greco ''hálimos'' (indoeur.).
+
+''meulla'', ''méurra'', ''meúrra'', ''miúrra'', ''maúrra'' «[[Turdus merula|merlo]]» (camp.), relitto sardiano o nuragico (-ll- conservato e suff.), da connettere con ''mérula'' «merlo» (vedi) [che invece deriva dal seg. vocabolo latino] e da confrontare – non derivare – con il lat. ''merula'' che probabilmente è di origine indoeur. (DELL, DELI).
+
+''népide'', ''nébide'', ''nébida'', ''nébidi'' «[[nebbia]]» ([[Barbagia]] e Sardegna merid.); relitto sardiano o nuragico, da confrontare – non derivare - con il greco néphos «nebbia» (indeur.) (LISPR).
+
+''saurra'' «umidità della notte, [[brina]], [[rugiada]]» (log.), toponimi Saurrecci ([[Guspini]]), Zaurrái ([[Isili]]), Aurracci ([[Ussassai]]), Urracci (Guspini) (suffissi e accento); relitto sardiano o nuragico, probabilmente da confrontare – non derivare - con una metatasi, con i lat. ''ros'', ''roris'', [[Lingua lituana|lituano]] ''rasà'', ant. slavo ''rosa'', [[Lingua vedica|vedico]] ''rasá'' «rugiada» e con il [[sanscrito]] ''rásah'' «umidità» (DELL) e quindi indoeur. (corrige DILS, LISPR).|Massimo Pittau, Appellativi Nuragici di matrice Indoeuropea}}
+
+Alcuni ricercatori associano l'elemento etrusco, o meglio un'influenza "[[Lingua retica|retico]]-etruscoide", al suffisso -èna, che contraddistingue diversi toponimi presenti nell'[[Italia centrale]] ([[Toscana]], [[Umbria]], [[Tuscia]] e [[Marsica]]) e nel [[Veneto]], attraversando [[Emilia]] e [[Romagna]]. L'uso di questo suffisso è documentato, almeno dal Medioevo, anche nella parte meridionale della Corsica e lungo la costa orientale della Sardegna ([[Gallura]], [[Barbagia]], [[Ogliastra]]), come nel caso di ''Arzachèna, Lugulèna'' e altri simili<ref>Mauro Maxia, Toponimi ricorrenti nel Mediterraneo occidentale, 2008, p.221-227</ref>.
+
+===Altre ipotesi===
+[[File:TISCALI, interno della dolina. Sulla sinistra la parete di una capanna del villaggio di origine preistorica.jpg|thumb|Il sito di Tiscali, tra [[Dorgali]] e [[Oliena]]]]
+Secondo Guido Borghi, dell'[[università di Genova]], il [[toponimo]] *[[Tiscali (sito archeologico)|''Thìscali'']]<nowiki/>potrebbe derivare dal [[Lingua protoindoeuropea|protoindoeuropeo]] *''Dʱĭhₓ-s-kə̥̥̆ₐ-lĭhₐ'' con il significato di "la piccola (montagna) nell'insieme dei territori che sono in bella vista"<ref>{{Cita|Brenda Man Qing Ong, Francesco Perono Cacciafoco|p. 14|Man Qing Ong, Perono Cacciafoco}}.</ref>.Molto più suadente l'ipotesi che si tratti invece della base ie. *''dusk''- 'cespuglio, bosco' che ha riscontri in lingue e dialetti europei, che si presenta anche con assordimento iniziale *''tusk-, tisk-'' e che trova ragioni nel territorio selvoso del circondario.<ref>Alberto G. Areddu, ''Quaderni di Semantica'' X, 2024</ref>.
+
+==Convivenza di più lingue in età nuragica==
+[[File:Etnie Nuragiche-2.svg|thumb|left|Le etnie nuragiche.]]
+A giudizio dell'[[archeologo]] Giovanni Ugas, nell'isola non sarebbe stata presente una lingua unitaria ma almeno tre lingue corrispondenti al numero delle principali etnie nuragiche, vale a dire<ref>{{Cita|Giovanni Ugas|p. 241|Ugas}}.</ref>:
+*[[Balari]]: [[Cultura del vaso campaniforme|Proto-Iberi]] (preindoeuropei) o indoeuropei
+*[[Corsi (popolo antico)|Corsi]]: [[Liguri]], preindoeuropei
+*[[Iliensi]]/Iolei: [[Libu|Libi]], preindoeuropei
+
+A detta di Ugas le divisioni etnico-linguistiche nuragiche sarebbero in qualche modo alla base delle odierne differenziazioni linguistiche dell'isola nei ceppi [[Lingua sarda|sardo]] [[Lingua sarda logudorese|logudorese]] e [[Lingua sarda campidanese|campidanese]], oltre che [[Lingua gallurese|gallurese]]<ref>{{Cita|Giovanni Ugas|p. 253|Ugas}}.</ref>. Lo studio in questione tuttavia apporta pochi elementi di tipo linguistico su cui basare tale divisione originaria. In generale, lo scenario proposto da Ugas non si discosta più di tanto da quello descritto dal Terracini; la differenza di rilievo fra le due teorie è rappresentata dall'aggiunta da parte di Ugas di una terza area linguistica "balarica", forse indoeuropea, nella Sardegna nord-occidentale.
+
+Ugas, sulla base di alcuni segni scoperti su resti di ceramiche, pietre e metallo, ha proposto che le popolazioni nuragiche o parte di esse adottarono a partire dalla prima [[età del ferro]] un [[alfabeto]] simile a quello utilizzato in [[Beozia]] detto ''[[Alfabeti greci arcaici|rosso occidentale]]''<ref>{{Cita pubblicazione|nome=Giovanni|cognome=Ugas|data=2013|titolo=I segni numerali e di scrittura in Sardegna tra l'età del Bronzo e il Primo Ferro|rivista=Tharros Felix|volume=5|pp=297-381}}</ref><ref>{{cita web|url=https://gianfrancopintore.blogspot.it/2012/07/nuraghi-shardana-scrittura-ed-altre.html|titolo=Nuraghi, Shardana, scrittura e altre questioni - Giovanni Ugas|accesso=1º dicembre 2022}}</ref><ref>{{cita web|url= https://notizie.tiscali.it/interviste/articoli/ugas-scrittura-nuragica-intervista3/|titolo=Scrittura nuragica, Ugas: "Oltre 60 reperti con segni alfabetici e numerici"|accesso=1º dicembre 2015}}</ref>.
+
+==Note==
+<references/>
+
+== Bibliografia ==
+*[[Giovanni Spano]], ''Vocabolario sardo geografico patronimico ed etimologico'', Cagliari, 1873
+*[[Max Leopold Wagner]], (DE) ''Historische Lautlehre des Sardischen'' (Fonetica storica del sardo), 1941
+*Max Leopold Wagner, ''La lingua sarda. Storia, spirito e forma'', Berna, 1950; (ora a cura di G. Paulis, Nuoro, 1997)
+*Alberto G. Areddu, "Un'ipotesi balcanica per il Nuragico", ''Quaderni di semantica'' X, 2024
+*Alberto G. Areddu, ''Epifanie sostratiche. Le th-words del sardo e dell'albanes''e, Torino, 2021
+*[[Johannes Hubschmid]], ''Sardische Studien'', Berna (1953)
+*Max Leopold Wagner, ''D.E.S. - Dizionario etimologico sardo'', DES, Heidelberg, 1960-64
+*[[Giulio Paulis]], ''I nomi di luogo in Sardegna'', Sassari (1987)
+*[[Heinz Jürgen Wolf]], ''Studi barbaricini: miscellanea di saggi di linguistica sarda'', Cagliari, 1992.
+*Heinz Jürgen Wolf, ''Studia ex hilaritate : mélanges de linguistique et d'onomastique sardes et romanes offerts à Monsieur Heinz Jürgen Wolf'', 1996
+*Heinz Jürgen Wolf, ''Toponomastica barbaricina: i nomi di luogo dei comuni di Fonni, Gagoi, Lodine, Mamoiada, Oliena, Ollolai, Olzai, Orgòsolo, Ovodda'', Editore Insula, Nuoro, 1998 ISBN 8886111096
+*Helmut Rix, ''Rätisch und Etruskisch'', Innsbruck 1998
+*Dieter H. Steinbauer, ''Neues Handbuch des Etruskischen'', St. Katharinen 1999
+*Massimo Pittau, ''La lingua sardiana o dei Protosardi'', Cagliari (2000)
+*Giovanni Ugas, ''L'alba dei Nuraghi'', Cagliari (2005)
+*[[Eduardo Blasco Ferrer]], ''Storia della lingua sarda. Dal paleolitico alla musica rap'', Cagliari (2009)
+*Eduardo Blasco Ferrer, ''Paleosardo. Le radici linguistiche della Sardegna neolitica'', Berlin/New York (2010)
+*Giulio Paulis, ''Il paleosardo: retrospettive e prospettive'', in «Aion. Annali del Dipartimento di Studi del Mondo Classico e del Mediterraneo Antico — Sezione linguistica» 30, n. 4, 2010, pp.&nbsp;11–61.
+*Massimo Pittau, ''Lingua nuragica indoeuropea'', (2018)
+*Brenda Man Qing Ong, Francesco Perono Cacciafoco, Unveiling the Enigmatic Origins of Sardinian Toponyms, «[[Language (rivista)|Languages]]», 7, 2, 131: 1-19, Paper, DOI: https://doi.org/10.3390/languages7020131. (2021-2022)
+* {{Cita libro|titolo=The pre‑Roman elements of the Sardinian lexicon |nome=Cid |cognome=Swanenvleugel |editore=LOT Publications |isbn=978-94-6093-472-8 |data=2025 |url=https://www.lotpublications.nl/the-preroman-elements-of-the-sardinian-lexicon}}
+
+==Voci correlate==
+* [[Protosardi]]
+* [[Civiltà nuragica]]
+* [[Lingua sarda]]
+* [[Storia della lingua sarda]]
+* [[Grammatica sarda]]
+* [[Lessico della lingua sarda]]
+* [[Sardegna]]
+* [[Toponimi della Sardegna]]
+* [[Lingua paleocorsa]]
+
+{{Civiltà nuragica}}
+{{portale|linguistica|Sardegna}}
+
+[[Categoria:Lingue estinte|Protosardo]]
+[[Categoria:Civiltà nuragica]]
+[[Categoria:Storia della Sardegna]]
+[[Categoria:Lingue e dialetti della Sardegna|Protosardo]]

@@ -1,0 +1,961 @@
+{
+"south": [
+{
+"name": "Alússara",
+"place": "Tertenia/Villaputzu",
+"phon": "alussara"
+},
+{
+"name": "Anghiddái",
+"place": "Baunei, gisterru ; vedi",
+"phon": "angiddai"
+},
+{
+"name": "Ardái",
+"place": "Villa San Pietro",
+"phon": "ardai"
+},
+{
+"name": "Árdara",
+"place": "Comune di A.",
+"phon": "ardara"
+},
+{
+"name": "Arenaghes",
+"place": "Neoneli",
+"phon": "arenages"
+},
+{
+"name": "Arenái",
+"place": "Urzulei",
+"phon": "arenai"
+},
+{
+"name": "Arrenele",
+"place": "Seulo",
+"phon": "arrenele"
+},
+{
+"name": "Asuai",
+"place": "Asuái",
+"phon": "asuai"
+},
+{
+"name": "Atzanele",
+"place": "Triei",
+"phon": "azanele"
+},
+{
+"name": "Aurreddus",
+"place": "Gergei",
+"phon": "aurreddus"
+},
+{
+"name": "Bannari",
+"place": "Bánnari di Usellus",
+"phon": "bannari"
+},
+{
+"name": "Bari Sardo",
+"place": "Barì, Baríe",
+"phon": "bari"
+},
+{
+"name": "Baunei",
+"place": "Baunéi",
+"phon": "baunei"
+},
+{
+"name": "Campionna",
+"place": "Teulada",
+"phon": "kampionna"
+},
+{
+"name": "Cavanna",
+"place": "Guasila",
+"phon": "kabanna"
+},
+{
+"name": "Cerobeddái",
+"place": "Usellus",
+"phon": "kerobeddai"
+},
+{
+"name": "Collèo",
+"place": "Sant’Andrea Frius",
+"phon": "kolleo"
+},
+{
+"name": "Colostrai",
+"place": "Colostrái",
+"phon": "kolostrai"
+},
+{
+"name": "Coronèa",
+"place": "Aritzo",
+"phon": "koronea"
+},
+{
+"name": "Coruna",
+"place": "Simala",
+"phon": "koruna"
+},
+{
+"name": "Cuccurada",
+"place": "Mogoro",
+"phon": "kukkurada"
+},
+{
+"name": "Cuscullái",
+"place": "Villagrande Strisaili",
+"phon": "kuskullai"
+},
+{
+"name": "Garoffai",
+"place": "Baunei",
+"phon": "garoffai"
+},
+{
+"name": "Gergei",
+"place": "Gergèi",
+"phon": "gergei"
+},
+{
+"name": "Gerrei",
+"place": "Gerrèi",
+"phon": "gerrei"
+},
+{
+"name": "Ghirovái",
+"place": "Urzulei",
+"phon": "girobai"
+},
+{
+"name": "Goritto",
+"place": "Dorgali",
+"phon": "goritto"
+},
+{
+"name": "Goni",
+"place": "Gòni, Gònni",
+"phon": "goni"
+},
+{
+"name": "Gonnalè e Gonnatzè",
+"place": "Tonara",
+"phon": "gonnale"
+},
+{
+"name": "Grugua",
+"place": "Grugúa",
+"phon": "grugua"
+},
+{
+"name": "Gurgúi",
+"place": "Villaverde",
+"phon": "gurgui"
+},
+{
+"name": "Guruè",
+"place": "Talana, rivo",
+"phon": "gurue"
+},
+{
+"name": "Guspini",
+"place": "Gúspini",
+"phon": "guspini"
+},
+{
+"name": "Issiria",
+"place": "Issiría",
+"phon": "issiria"
+},
+{
+"name": "Ittitzái",
+"place": "Nughedu S. Vittoria",
+"phon": "ittizai"
+},
+{
+"name": "Jerzu",
+"place": "Jértzu; Jersu nell'Ottocento",
+"phon": "jerzu"
+},
+{
+"name": "Laconi",
+"place": "Láconi, pronunzia locale anche Lácuni",
+"phon": "lakoni"
+},
+{
+"name": "Laddéi",
+"place": "Gadoni, guado",
+"phon": "laddei"
+},
+{
+"name": "Lanusei",
+"place": "Lanuséi e Lanusè",
+"phon": "lanusei"
+},
+{
+"name": "Loddúa",
+"place": "Allai/Fordongianus",
+"phon": "loddua"
+},
+{
+"name": "Lódulu",
+"place": "Lanusei",
+"phon": "lodulu"
+},
+{
+"name": "Lotzorai",
+"place": "Lotzorái",
+"phon": "lozorai"
+},
+{
+"name": "Margoddi",
+"place": "Villamassargia",
+"phon": "margoddi"
+},
+{
+"name": "Mogoro",
+"place": "Mògoro",
+"phon": "mogoro"
+},
+{
+"name": "Nieddái",
+"place": "Arzana",
+"phon": "nieddai"
+},
+{
+"name": "Nurallao",
+"place": "Nuralláo, pronunzia locale Nurádda",
+"phon": "nurallao"
+},
+{
+"name": "Nuraminis",
+"place": "Nuráminis",
+"phon": "nuraminis"
+},
+{
+"name": "Orga",
+"place": "Dorgali, fonte",
+"phon": "orga"
+},
+{
+"name": "Ovolaccio",
+"place": "Desulo",
+"phon": "obolakkio"
+},
+{
+"name": "Sadali",
+"place": "Sádali, pronunzia locale e ant. Sádili",
+"phon": "sadali"
+},
+{
+"name": "Samatzai",
+"place": "Samatzái",
+"phon": "samazai"
+},
+{
+"name": "Samugheo",
+"place": "Samughèo , pronunzia locale Samughéu",
+"phon": "samugeo"
+},
+{
+"name": "Sardara",
+"place": "Sárdara",
+"phon": "sardara"
+},
+{
+"name": "Sardasái",
+"place": "Esterzili",
+"phon": "sardasai"
+},
+{
+"name": "Satzaròi",
+"place": "Arbus",
+"phon": "sazaroi"
+},
+{
+"name": "Saurrecci",
+"place": "Guspini",
+"phon": "saurrekki"
+},
+{
+"name": "Scopulavè",
+"place": "Triei, punta",
+"phon": "skopulabe"
+},
+{
+"name": "Siserbi",
+"place": "Baunei",
+"phon": "siserbi"
+},
+{
+"name": "Sturrúi",
+"place": "Gésico, Sèlegas, Sínnai",
+"phon": "sturrui"
+},
+{
+"name": "Talana",
+"place": "Talána, ad Orgosolo Telána",
+"phon": "talana"
+},
+{
+"name": "Talassa",
+"place": "Esterzili",
+"phon": "talassa"
+},
+{
+"name": "Taleri",
+"place": "Neoneli, Noragugume, Orani, Tiana",
+"phon": "taleri"
+},
+{
+"name": "Tollínnoro",
+"place": "Nughedu S. Vittoria",
+"phon": "tollinnoro"
+},
+{
+"name": "Triei",
+"place": "Triéi",
+"phon": "triei"
+},
+{
+"name": "Trobeddái",
+"place": "Usellus",
+"phon": "trobeddai"
+},
+{
+"name": "Trocaccis",
+"place": "Suelli",
+"phon": "trokakkis"
+},
+{
+"name": "Trolèi",
+"place": "Talana",
+"phon": "trolei"
+},
+{
+"name": "Tuddái",
+"place": "Arzana",
+"phon": "tuddai"
+},
+{
+"name": "Zaurrai",
+"place": "TZ",
+"phon": "zaurrai"
+},
+{
+"name": "Zeddiani",
+"place": "Tzeddiáni, nell'Ottocento anche TZeddiána",
+"phon": "zeddiani"
+},
+{
+"name": "Zinnéberu",
+"place": "TZ",
+"phon": "zinneberu"
+},
+{
+"name": "Zinnigas",
+"place": "TZ",
+"phon": "zinnigas"
+}
+],
+"north": [
+{
+"name": "Alà dei Sardi",
+"place": "Comune di A.",
+"phon": "ala"
+},
+{
+"name": "Alchènnero",
+"place": "Cossoine, rivo",
+"phon": "alkennero"
+},
+{
+"name": "Alisè",
+"place": "Buddusò, Olbia",
+"phon": "alise"
+},
+{
+"name": "Ampridda",
+"place": "Chiaramonti",
+"phon": "ampridda"
+},
+{
+"name": "Ánnaru",
+"place": "Giave",
+"phon": "annaru"
+},
+{
+"name": "Attilighelta",
+"place": "Pozzomaggiore",
+"phon": "attiligelta"
+},
+{
+"name": "Baccu di la péntima",
+"place": "Olbia",
+"phon": "bakku"
+},
+{
+"name": "Balanotti",
+"place": "Oschiri",
+"phon": "balanotti"
+},
+{
+"name": "Balidone",
+"place": "Olbia",
+"phon": "balidone"
+},
+{
+"name": "Barrastone",
+"place": "Erula",
+"phon": "barrastone"
+},
+{
+"name": "Berchiddu",
+"place": "Buddusò",
+"phon": "berkiddu"
+},
+{
+"name": "Berchialò",
+"place": "Orani",
+"phon": "berkialo"
+},
+{
+"name": "Biddichena",
+"place": "Arzachena",
+"phon": "biddikena"
+},
+{
+"name": "Billitènnero",
+"place": "Martis",
+"phon": "billitennero"
+},
+{
+"name": "Birgalavò",
+"place": "Budoni, Posada",
+"phon": "birgalabo"
+},
+{
+"name": "Birilá",
+"place": "Nughedu S. N.",
+"phon": "birila"
+},
+{
+"name": "Birisone",
+"place": "Mores, Osilo",
+"phon": "birisone"
+},
+{
+"name": "Bittittá",
+"place": "Alà",
+"phon": "bittitta"
+},
+{
+"name": "Bolóstiu",
+"place": "Alà",
+"phon": "bolostiu"
+},
+{
+"name": "Bolòttene",
+"place": "Cargeghe",
+"phon": "bolottene"
+},
+{
+"name": "Bortioccoro",
+"place": "Bortiòccoro, Ortiòccoro",
+"phon": "bortiokkoro"
+},
+{
+"name": "Bottidda",
+"place": "Bóttidda, Óttidda ; errata la scrittura Bottida",
+"phon": "bottidda"
+},
+{
+"name": "Buddureddu",
+"place": "Sorso",
+"phon": "buddureddu"
+},
+{
+"name": "Bulóriga",
+"place": "Bulzi",
+"phon": "buloriga"
+},
+{
+"name": "Buppittos",
+"place": "Berchidda, Laerru, Tula",
+"phon": "buppittos"
+},
+{
+"name": "Burrosu",
+"place": "Sedini",
+"phon": "burrosu"
+},
+{
+"name": "Busa",
+"place": "Martis",
+"phon": "busa"
+},
+{
+"name": "Buttángaru",
+"place": "Sorso",
+"phon": "buttangaru"
+},
+{
+"name": "Cácchile",
+"place": "Chiaramonti, Nule",
+"phon": "kakkile"
+},
+{
+"name": "Calvái",
+"place": "Perfugas",
+"phon": "kalbai"
+},
+{
+"name": "Caramalzu",
+"place": "Buddusò",
+"phon": "karamalzu"
+},
+{
+"name": "Caramatta",
+"place": "Bitti",
+"phon": "karamatta"
+},
+{
+"name": "Cherina",
+"place": "Chiaramonti",
+"phon": "kerina"
+},
+{
+"name": "Chighinele",
+"place": "Oschiri",
+"phon": "kiginele"
+},
+{
+"name": "Chilivani",
+"place": "Ozieri",
+"phon": "kilibani"
+},
+{
+"name": "Chiriddò",
+"place": "Oschiri",
+"phon": "kiriddo"
+},
+{
+"name": "Codina",
+"place": "Martis, Perfugas",
+"phon": "kodina"
+},
+{
+"name": "Coloru",
+"place": "Bonorva",
+"phon": "koloru"
+},
+{
+"name": "Cucculò",
+"place": "Pattada",
+"phon": "kukkulo"
+},
+{
+"name": "Cuccuru",
+"place": "Cúccuru",
+"phon": "kukkuru"
+},
+{
+"name": "Cugurra",
+"place": "Ozieri",
+"phon": "kugurra"
+},
+{
+"name": "Culuvorrò",
+"place": "Olbia-Berchiddeddu",
+"phon": "kuluborro"
+},
+{
+"name": "Curichena",
+"place": "S. Teresa",
+"phon": "kurikena"
+},
+{
+"name": "Eligannele",
+"place": "Buddusò",
+"phon": "eligannele"
+},
+{
+"name": "Errele",
+"place": "Pattada",
+"phon": "errele"
+},
+{
+"name": "Féstina",
+"place": "Olbia-San Pantaleo",
+"phon": "festina"
+},
+{
+"name": "Gabaru",
+"place": "Gábaru",
+"phon": "gabaru"
+},
+{
+"name": "Giolva",
+"place": "Bonorva",
+"phon": "giolba"
+},
+{
+"name": "Ilandra",
+"place": "Mara",
+"phon": "ilandra"
+},
+{
+"name": "Illorai",
+"place": "Illorái",
+"phon": "illorai"
+},
+{
+"name": "Ippinele",
+"place": "Ploaghe",
+"phon": "ippinele"
+},
+{
+"name": "Istidói",
+"place": "Padru",
+"phon": "istidoi"
+},
+{
+"name": "Laccaralò",
+"place": "Alà",
+"phon": "lakkaralo"
+},
+{
+"name": "Laccasi",
+"place": "Pattada",
+"phon": "lakkasi"
+},
+{
+"name": "Laddái",
+"place": "Loiri",
+"phon": "laddai"
+},
+{
+"name": "Lattúrigu",
+"place": "Padria, Pozzomaggiore",
+"phon": "latturigu"
+},
+{
+"name": "Leccherèo",
+"place": "Nulvi-Tergu",
+"phon": "lekkereo"
+},
+{
+"name": "Lócchiri",
+"place": "Anela, Nule, Orune, Oschiri",
+"phon": "lokkiri"
+},
+{
+"name": "Lòddoro",
+"place": "Pattada",
+"phon": "loddoro"
+},
+{
+"name": "Lodè",
+"place": "Comune di L., NU",
+"phon": "lode"
+},
+{
+"name": "Lorra",
+"place": "Alà",
+"phon": "lorra"
+},
+{
+"name": "Lottòa",
+"place": "Pattada",
+"phon": "lottoa"
+},
+{
+"name": "Mamottoni",
+"place": "Perfugas",
+"phon": "mamottoni"
+},
+{
+"name": "Mariddái",
+"place": "Mara",
+"phon": "mariddai"
+},
+{
+"name": "Masiènnera",
+"place": "Anela",
+"phon": "masiennera"
+},
+{
+"name": "Monteghe",
+"place": "Florinas",
+"phon": "montege"
+},
+{
+"name": "Murrái",
+"place": "Buddusò, nodu ; Escalaplano, Osini, Porto Torres",
+"phon": "murrai"
+},
+{
+"name": "Naraodda",
+"place": "Castelsardo, nuraghe",
+"phon": "naraodda"
+},
+{
+"name": "Neulavè",
+"place": "Buddusò",
+"phon": "neulabe"
+},
+{
+"name": "Nule",
+"place": "Comune di N., SS",
+"phon": "nule"
+},
+{
+"name": "Oltòvolo",
+"place": "Bonorva",
+"phon": "oltobolo"
+},
+{
+"name": "Òpporo",
+"place": "Muros",
+"phon": "opporo"
+},
+{
+"name": "Oridda",
+"place": "Sennori, Domusnovas/Villacidro",
+"phon": "oridda"
+},
+{
+"name": "Orosái",
+"place": "Birori/Bortigali, Pozzomaggiore",
+"phon": "orosai"
+},
+{
+"name": "Orredda",
+"place": "Nughedu S. N.",
+"phon": "orredda"
+},
+{
+"name": "Ortuine",
+"place": "Benetutti",
+"phon": "ortuine"
+},
+{
+"name": "Ospè",
+"place": "Pattada",
+"phon": "ospe"
+},
+{
+"name": "Ossi",
+"place": "Comune di O., SS",
+"phon": "ossi"
+},
+{
+"name": "Oviddè",
+"place": "V. Angius Ovoddè",
+"phon": "obidde"
+},
+{
+"name": "Ovilò",
+"place": "Loiri, Pattada",
+"phon": "obilo"
+},
+{
+"name": "Pátima",
+"place": "Erula, Loiri, Viddalba",
+"phon": "patima"
+},
+{
+"name": "Péntuma",
+"place": "Chiaramonti, Nulvi, Nughedu S. N.-Ozieri",
+"phon": "pentuma"
+},
+{
+"name": "Pèrcia",
+"place": "Mara",
+"phon": "perkia"
+},
+{
+"name": "Pischènnero",
+"place": "Bonnannaro-Mores",
+"phon": "piskennero"
+},
+{
+"name": "Póntidda",
+"place": "Olbia",
+"phon": "pontidda"
+},
+{
+"name": "Pubuliema",
+"place": "Pattada",
+"phon": "pubuliema"
+},
+{
+"name": "Rosè",
+"place": "Porto Torres",
+"phon": "rose"
+},
+{
+"name": "Salauspe",
+"place": "Bonorva",
+"phon": "salauspe"
+},
+{
+"name": "Saligarò",
+"place": "Siligo",
+"phon": "saligaro"
+},
+{
+"name": "Sárdara",
+"place": "Padria",
+"phon": "sardara"
+},
+{
+"name": "Sarrái",
+"place": "Loiri",
+"phon": "sarrai"
+},
+{
+"name": "Seddori",
+"place": "Pattada",
+"phon": "seddori"
+},
+{
+"name": "Segasidda",
+"place": "Sassari/Sennori",
+"phon": "segasidda"
+},
+{
+"name": "Seivvénnori",
+"place": "Ploaghe",
+"phon": "seibbennori"
+},
+{
+"name": "Sighizone",
+"place": "Chiaramonti",
+"phon": "sigizone"
+},
+{
+"name": "Silícaru",
+"place": "Chiaramonti",
+"phon": "silikaru"
+},
+{
+"name": "Silimbru",
+"place": "Ozieri",
+"phon": "silimbru"
+},
+{
+"name": "Sínnaro",
+"place": "Pattada",
+"phon": "sinnaro"
+},
+{
+"name": "Tannaule",
+"place": "Baunei, Olbia",
+"phon": "tannaule"
+},
+{
+"name": "Terriruju",
+"place": "Lodè, Nulvi, Orune, Padru",
+"phon": "terriruju"
+},
+{
+"name": "Tetti",
+"place": "Chiaramonti",
+"phon": "tetti"
+},
+{
+"name": "Téttile",
+"place": "Erula, Nulvi",
+"phon": "tettile"
+},
+{
+"name": "Tezi",
+"place": "Olbia, Onifai, Siniscola",
+"phon": "tezi"
+},
+{
+"name": "Tilèppere",
+"place": "Mara e Pozzomaggiore",
+"phon": "tileppere"
+},
+{
+"name": "Tilípera",
+"place": "Bonorva",
+"phon": "tilipera"
+},
+{
+"name": "Toa",
+"place": "Chiaramonti, Loiri, Olbia, S. Maria Coghinas",
+"phon": "toa"
+},
+{
+"name": "Tolovò",
+"place": "Bolotana, Ozieri",
+"phon": "tolobo"
+},
+{
+"name": "Topói",
+"place": "Padria",
+"phon": "topoi"
+},
+{
+"name": "Torpè",
+"place": "Comune di T., NU",
+"phon": "torpe"
+},
+{
+"name": "Tòvaru",
+"place": "Tergu",
+"phon": "tobaru"
+},
+{
+"name": "Trógliu",
+"place": "Castelsardo",
+"phon": "trogliu"
+},
+{
+"name": "Trovodda",
+"place": "Perfugas",
+"phon": "trobodda"
+},
+{
+"name": "Tulchis",
+"place": "Chiaramonti, Martis, Perfugas",
+"phon": "tulkis"
+},
+{
+"name": "Tungoni",
+"place": "Loiri, Viddalba",
+"phon": "tungoni"
+},
+{
+"name": "Turrumpis",
+"place": "Chiaramonti",
+"phon": "turrumpis"
+},
+{
+"name": "Tuvarággiu",
+"place": "Sorso",
+"phon": "tubaraggiu"
+},
+{
+"name": "Túvaru",
+"place": "Pattada",
+"phon": "tubaru"
+},
+{
+"name": "Últana",
+"place": "San Teodoro, Telti",
+"phon": "ultana"
+},
+{
+"name": "Vallái",
+"place": "Galtellì, Lodè",
+"phon": "ballai"
+}
+]
+}
