@@ -1,0 +1,62 @@
+{
+ "CONTROL+ Linear B vs Greek (same size as Sardinian combined)": {
+  "real": 0.3477186831705028,
+  "n_known": 369,
+  "n_lost": 700,
+  "trigram": {
+   "null_mean": 0.32434495990855494,
+   "z": -0.6590410895801023,
+   "p": 0.8235294117647058
+  }
+ },
+ "CONTROL- Linear A vs Maori (same size)": {
+  "real": 0.20007931065403772,
+  "n_known": 369,
+  "n_lost": 769,
+  "trigram": {
+   "null_mean": 0.09932792889345606,
+   "z": -2.246724095824299,
+   "p": 0.9803921568627451
+  }
+ },
+ "Linear A vs Paleo-Sardinian combined": {
+  "real": 0.1291486263335673,
+  "n_known": 369,
+  "n_lost": 769,
+  "trigram": {
+   "null_mean": 0.21385375080308805,
+   "z": 1.3224941037206583,
+   "p": 0.11764705882352941
+  }
+ },
+ "Linear A vs Paleo-Sardinian substrate appellatives": {
+  "real": 0.19281491777472656,
+  "n_known": 121,
+  "n_lost": 769,
+  "trigram": {
+   "null_mean": 0.16195859784879782,
+   "z": -0.43780795846928083,
+   "p": 0.6666666666666666
+  }
+ },
+ "Linear A vs south Sardinian toponyms (Ilienses area)": {
+  "real": 0.23668298407463903,
+  "n_known": 118,
+  "n_lost": 769,
+  "trigram": {
+   "null_mean": 0.25845137063934187,
+   "z": 0.20420894360633857,
+   "p": 0.43137254901960786
+  }
+ },
+ "Linear A vs north Sardinian toponyms (Corsi/Balares area)": {
+  "real": 0.32794338898819037,
+  "n_known": 134,
+  "n_lost": 769,
+  "trigram": {
+   "null_mean": 0.2392077296188258,
+   "z": -1.0497868031731155,
+   "p": 0.8823529411764706
+  }
+ }
+}
