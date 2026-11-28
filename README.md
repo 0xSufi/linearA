@@ -1,4 +1,4 @@
-# linearA.readme
+# linearA
 
 A computational-linguistics research project exploring the undeciphered **Linear A** (Minoan) script. It combines a neural language model (GPT-2) with a hand-built comparative lexicon of candidate related and substrate languages ("anchors"), and runs a set of experiments whose results are written up in `REPORT.md` and `article.pdf`.
 
